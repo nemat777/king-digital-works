@@ -223,6 +223,11 @@ function HomePage() {
         <div className="absolute inset-0 grid-lines opacity-40" aria-hidden="true" />
         <div className="relative mx-auto grid max-w-7xl items-center gap-14 px-5 py-20 md:py-28 lg:grid-cols-[1.05fr_0.95fr] lg:px-8">
           <div>
+            <img
+  src="/favicon.png"
+  alt="KiNG Digital Works"
+  className="mb-6 h-24 w-24 object-contain"
+/>
             <p className="inline-flex items-center gap-2 rounded-full border border-navy-foreground/20 bg-navy-foreground/5 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-navy-foreground/70">
               <Activity className="size-3.5 text-accent" aria-hidden="true" />
               Chicago Area Technology Partner
