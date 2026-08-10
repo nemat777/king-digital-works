@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import logoAsset from "../../assets/king-logo.png.asset.json";
 
 export function Logo({ tone = "dark" }: { tone?: "dark" | "light" }) {
   return (
@@ -7,16 +8,13 @@ export function Logo({ tone = "dark" }: { tone?: "dark" | "light" }) {
       className="group inline-flex items-center gap-2.5"
       aria-label="KiNG Digital Works — home"
     >
-      <span
-        className={`grid size-9 place-items-center rounded-md border font-display text-sm font-bold tracking-tight transition-colors ${
-          tone === "light"
-            ? "border-navy-foreground/25 bg-navy-foreground/10 text-navy-foreground"
-            : "border-border bg-navy text-navy-foreground"
-        }`}
-        aria-hidden="true"
-      >
-        K
-      </span>
+      <img
+        src={logoAsset.url}
+        alt="KiNG Digital Works logo"
+        width={36}
+        height={36}
+        className={`size-9 object-contain ${tone === "light" ? "invert" : ""}`}
+      />
       <span className="flex flex-col leading-none">
         <span
           className={`font-display text-[15px] font-bold tracking-tight ${
@@ -30,7 +28,7 @@ export function Logo({ tone = "dark" }: { tone?: "dark" | "light" }) {
             tone === "light" ? "text-navy-foreground/60" : "text-muted-foreground"
           }`}
         >
-          Technology Solutions
+          Digital Works
         </span>
       </span>
     </Link>
