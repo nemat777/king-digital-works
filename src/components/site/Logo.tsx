@@ -1,5 +1,4 @@
 import { Link } from "@tanstack/react-router";
-import logoAsset from "../../assets/king-logo.png.asset.json";
 
 export function Logo({ tone = "dark" }: { tone?: "dark" | "light" }) {
   return (
@@ -9,7 +8,7 @@ export function Logo({ tone = "dark" }: { tone?: "dark" | "light" }) {
       aria-label="KiNG Digital Works — home"
     >
       <img
-        src={logoAsset.url}
+        src="/favicon.png"
         alt="KiNG Digital Works logo"
         width={36}
         height={36}
