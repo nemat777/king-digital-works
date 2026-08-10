@@ -47,7 +47,7 @@ export function ButtonLink({
   return (
     <Link
       to={to}
-      hash={hash}
+      {...(hash ? { hash } : {})}
       className={`${base} ${variants[variant]} ${sizes[size]} ${className}`}
     >
       {children}
