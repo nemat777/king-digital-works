@@ -27,13 +27,13 @@ import { NetworkVisual } from "../components/site/NetworkVisual";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "KiNG Technology Solutions | Small Business IT Support & Networking" },
+      { title: "KiNG Digital Works | Small Business IT Support & Networking" },
       {
         name: "description",
         content:
           "Managed IT services, business networking, websites, and security for small businesses in the Chicago area. Reliable technology support without an internal IT department.",
       },
-      { property: "og:title", content: "KiNG Technology Solutions | Small Business IT & Networking" },
+      { property: "og:title", content: "KiNG Digital Works | Small Business IT & Networking" },
       {
         property: "og:description",
         content:
@@ -231,7 +231,7 @@ function HomePage() {
               Technology that works for your business.
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-navy-foreground/70">
-              KiNG Technology Solutions provides reliable IT, networking, web, and security
+              KiNG Digital Works provides reliable IT, networking, web, and security
               solutions for small businesses throughout the Chicago area.
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-3">
@@ -261,7 +261,7 @@ function HomePage() {
                 performing, business slows down.
               </p>
               <p>
-                KiNG Technology Solutions gives you a reliable technology partner without the cost
+                KiNG Digital Works gives you a reliable technology partner without the cost
                 and complexity of maintaining a large internal IT department.
               </p>
             </>

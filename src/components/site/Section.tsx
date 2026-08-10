@@ -95,7 +95,7 @@ export function FeatureList({ items, tone = "default" }: { items: string[]; tone
 
 export function CTASection({
   headline = "Let's make your technology work better.",
-  text = "Whether you need a new network, ongoing IT support, a better website, or help planning your next technology upgrade, KiNG Technology Solutions can help.",
+  text = "Whether you need a new network, ongoing IT support, a better website, or help planning your next technology upgrade, KiNG Digital Works can help.",
 }: {
   headline?: string;
   text?: string;

@@ -27,7 +27,7 @@ export const Route = createFileRoute("/networking")({
           "@context": "https://schema.org",
           "@type": "Service",
           serviceType: "Business network installation and Wi-Fi design",
-          provider: { "@type": "Organization", name: "KiNG Technology Solutions" },
+          provider: { "@type": "Organization", name: "KiNG Digital Works" },
           areaServed: "Chicago, Illinois",
           offers: {
             "@type": "Offer",

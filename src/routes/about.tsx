@@ -5,17 +5,17 @@ import { CTASection, PageHero, Section, SectionHeading } from "../components/sit
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About KiNG Technology Solutions | Founder Kian Nematollahi" },
+      { title: "About KiNG Digital Works | Founder Kian Nematollahi" },
       {
         name: "description",
         content:
-          "KiNG Technology Solutions was founded by Kian Nematollahi to give small businesses reliable, thoughtful technology support without a large IT organization.",
+          "KiNG Digital Works was founded by Kian Nematollahi to give small businesses reliable, thoughtful technology support without a large IT organization.",
       },
-      { property: "og:title", content: "About KiNG Technology Solutions" },
+      { property: "og:title", content: "About KiNG Digital Works" },
       {
         property: "og:description",
         content:
-          "Technology should make your business easier, not harder. Meet the founder behind KiNG Technology Solutions.",
+          "Technology should make your business easier, not harder. Meet the founder behind KiNG Digital Works.",
       },
       { property: "og:url", content: "/about" },
     ],
@@ -30,7 +30,7 @@ function AboutPage() {
       <PageHero
         eyebrow="About"
         title="Technology should make your business easier, not harder."
-        subtitle="KiNG Technology Solutions is a Chicago-area technology company helping small businesses build and maintain technology they can rely on."
+        subtitle="KiNG Digital Works is a Chicago-area technology company helping small businesses build and maintain technology they can rely on."
       >
         <ConsultationButton size="lg" />
       </PageHero>
@@ -50,7 +50,7 @@ function AboutPage() {
               </h2>
               <p className="mt-1.5 text-sm font-medium text-accent">Founder &amp; CEO</p>
               <p className="mt-5 text-sm leading-relaxed text-navy-foreground/65">
-                Kian is the founder of KiNG Technology Solutions and the primary point of contact
+                Kian is the founder of KiNG Digital Works and the primary point of contact
                 for every client engagement.
               </p>
             </div>
@@ -63,7 +63,7 @@ function AboutPage() {
               intro={
                 <>
                   <p>
-                    Kian Nematollahi founded KiNG Technology Solutions to give small businesses a
+                    Kian Nematollahi founded KiNG Digital Works to give small businesses a
                     technology partner they can call directly. His focus is on the fundamentals that
                     keep an office running: well-designed networks, dependable Wi-Fi, managed
                     devices, sound security practices, and websites that represent the business

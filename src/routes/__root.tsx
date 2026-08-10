@@ -80,21 +80,21 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "KiNG Technology Solutions | Small Business IT, Networking & Web" },
+      { title: "KiNG Digital Works | Small Business IT, Networking & Web" },
       {
         name: "description",
         content:
-          "KiNG Technology Solutions provides managed IT, business networking, websites, and security for small businesses in the Chicago area.",
+          "KiNG Digital Works provides managed IT, business networking, websites, and security for small businesses in the Chicago area.",
       },
-      { name: "author", content: "KiNG Technology Solutions" },
-      { property: "og:site_name", content: "KiNG Technology Solutions" },
+      { name: "author", content: "KiNG Digital Works" },
+      { property: "og:site_name", content: "KiNG Digital Works" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "theme-color", content: "#141c2b" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/favicon.png", type: "image/png" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
@@ -108,7 +108,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "ProfessionalService",
-          name: "KiNG Technology Solutions",
+          name: "KiNG Digital Works",
           slogan: "Technology that works for your business.",
           description:
             "IT, networking, web, and security solutions for small businesses in the Chicago area.",
