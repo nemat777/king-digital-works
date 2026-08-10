@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
+import { Route as ContactRouteImport } from './routes/contact'
 import { Route as NetworkingRouteImport } from './routes/networking'
 import { Route as PricingRouteImport } from './routes/pricing'
 import { Route as ServicesRouteImport } from './routes/services'
@@ -24,6 +25,11 @@ const IndexRoute = IndexRouteImport.update({
 const AboutRoute = AboutRouteImport.update({
   id: '/about',
   path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
 const NetworkingRoute = NetworkingRouteImport.update({
@@ -50,6 +56,7 @@ const WebSolutionsRoute = WebSolutionsRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
   '/networking': typeof NetworkingRoute
   '/pricing': typeof PricingRoute
   '/services': typeof ServicesRoute
@@ -58,6 +65,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
   '/networking': typeof NetworkingRoute
   '/pricing': typeof PricingRoute
   '/services': typeof ServicesRoute
@@ -67,6 +75,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
   '/networking': typeof NetworkingRoute
   '/pricing': typeof PricingRoute
   '/services': typeof ServicesRoute
@@ -75,14 +84,27 @@ export interface FileRoutesById {
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
-    '/' | '/about' | '/networking' | '/pricing' | '/services' | '/web-solutions'
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/networking'
+    | '/pricing'
+    | '/services'
+    | '/web-solutions'
   fileRoutesByTo: FileRoutesByTo
   to:
-    '/' | '/about' | '/networking' | '/pricing' | '/services' | '/web-solutions'
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/networking'
+    | '/pricing'
+    | '/services'
+    | '/web-solutions'
   id:
     | '__root__'
     | '/'
     | '/about'
+    | '/contact'
     | '/networking'
     | '/pricing'
     | '/services'
@@ -92,6 +114,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
+  ContactRoute: typeof ContactRoute
   NetworkingRoute: typeof NetworkingRoute
   PricingRoute: typeof PricingRoute
   ServicesRoute: typeof ServicesRoute
@@ -112,6 +135,13 @@ declare module '@tanstack/react-router' {
       path: '/about'
       fullPath: '/about'
       preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/networking': {
@@ -148,6 +178,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
+  ContactRoute: ContactRoute,
   NetworkingRoute: NetworkingRoute,
   PricingRoute: PricingRoute,
   ServicesRoute: ServicesRoute,
