@@ -61,7 +61,7 @@ export function Footer() {
 
       <div className="border-t border-border">
         <div className="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-6 text-xs text-muted-foreground md:flex-row md:items-center md:justify-between lg:px-8">
-          <p>© {new Date().getFullYear()} KiNG Technology Solutions. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} KiNG Digital Works. All rights reserved.</p>
           <p>Serving the Chicago North Shore, Greater Chicago, and Illinois.</p>
         </div>
       </div>

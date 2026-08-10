@@ -5,7 +5,7 @@ export function Logo({ tone = "dark" }: { tone?: "dark" | "light" }) {
     <Link
       to="/"
       className="group inline-flex items-center gap-2.5"
-      aria-label="KiNG Technology Solutions — home"
+      aria-label="KiNG Digital Works — home"
     >
       <span
         className={`grid size-9 place-items-center rounded-md border font-display text-sm font-bold tracking-tight transition-colors ${

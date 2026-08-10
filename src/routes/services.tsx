@@ -10,7 +10,7 @@ export const Route = createFileRoute("/services")({
       {
         name: "description",
         content:
-          "Small business IT support, network installation, website development, and security services from KiNG Technology Solutions in the Chicago area.",
+          "Small business IT support, network installation, website development, and security services from KiNG Digital Works in the Chicago area.",
       },
       { property: "og:title", content: "Technology Services for Small Businesses | KiNG" },
       {

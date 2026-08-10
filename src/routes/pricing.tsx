@@ -12,7 +12,7 @@ export const Route = createFileRoute("/pricing")({
         content:
           "Transparent starting prices for network assessments, managed IT support, website projects, and network installations for small businesses.",
       },
-      { property: "og:title", content: "KiNG Technology Solutions Pricing" },
+      { property: "og:title", content: "KiNG Digital Works Pricing" },
       {
         property: "og:description",
         content:

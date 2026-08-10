@@ -8,13 +8,13 @@ import { buttonClasses } from "../components/site/CTAButton";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact KiNG Technology Solutions | Schedule a Consultation" },
+      { title: "Contact KiNG Digital Works | Schedule a Consultation" },
       {
         name: "description",
         content:
-          "Schedule a consultation with KiNG Technology Solutions for managed IT support, business networking, websites, or security in the Chicago area.",
+          "Schedule a consultation with KiNG Digital Works for managed IT support, business networking, websites, or security in the Chicago area.",
       },
-      { property: "og:title", content: "Contact KiNG Technology Solutions" },
+      { property: "og:title", content: "Contact KiNG Digital Works" },
       {
         property: "og:description",
         content:
@@ -281,7 +281,7 @@ function ContactPage() {
 
           <aside className="space-y-5">
             <div className="rounded-2xl border border-border bg-surface p-7">
-              <h2 className="text-lg font-semibold text-foreground">KiNG Technology Solutions</h2>
+              <h2 className="text-lg font-semibold text-foreground">KiNG Digital Works</h2>
               <ul className="mt-6 space-y-4 text-sm text-muted-foreground">
                 <li className="flex items-start gap-3">
                   <User className="mt-0.5 size-4 shrink-0 text-accent" aria-hidden="true" />
